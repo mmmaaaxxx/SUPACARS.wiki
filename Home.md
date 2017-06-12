@@ -1,9 +1,9 @@
 Welcome to the SUPACARS wiki!
-#SUPACARS
+# SUPACARS
 
 ACARS is an acronym for Aircraft Communications Addressing and Reporting System. It is a digital datalink system that enables the transmission of short messages between aircraft and ground stations via airband radio or satellite. The protocol was designed by Aeronautical Radio Incorporated (ARINC) and first deployed in 1976 in the USA to reduce crew workload. This version of ACARS receiver has been developed in the context of our final year project at ISAE-SUPAERO. The main goal of the project was to demonstrate the feasibility and simplicity of implementation of this kind of receiver thanks to SDR technology.
 
-##How to install GNU Radio
+## How to install GNU Radio
 
 GNU Radio is a free software development toolkit that provides the signal processing runtime and processing blocks to implement software radios using readily-available, low-cost external RF hardware and commodity processors. It is widely used in hobbyist, academic and commercial environments to support wireless communications research as well as to implement real-world radio systems.
 
