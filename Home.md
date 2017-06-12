@@ -39,7 +39,7 @@ This block is supposed to receive asynchronous messages from the ACARSdecoder ou
 
 ## An example of receiver implementation with the ACARSDecoder and the ACARSParser blocks
 
-!suparcars-receiver-example.png!
+![GNU Radio architecture overview](https://sourceforge.isae.fr/attachments/download/2340/supacars-architecture.png)
 
 
 The *UHD USRP Source* block allow the configuration of the SDR receiver with the following parameters :
