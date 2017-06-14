@@ -42,7 +42,7 @@ This block is supposed to receive asynchronous messages from the ACARSdecoder ou
 ![GNU Radio architecture overview](https://sourceforge.isae.fr/attachments/download/2340/supacars-architecture.png)
 
 
-The *UHD USRP Source* block allow the configuration of the SDR receiver with the following parameters :
+The *UHD USRP Source* block allows the configuration of the SDR receiver with the following parameters :
  - central frequency  = 131,215 MHz
  - sampling frequency = 500 KHz
 
