@@ -46,7 +46,7 @@ The *UHD USRP Source* block allow the configuration of the SDR receiver with the
  - central frequency  = 131,215 MHz
  - sampling frequency = 500 KHz
 
-The *Low Pass Filter* block with a cut-off frequency of 5 KHz allow to retrieve the band of interest. A resampling of the signal at the frequency of 48 KHz is computed by the *Polyphase Arbitrary Resampler* block, then an amplitude demodulation is done by the *ComplexToMag* and *DC Blocker* blocks. The *ACARSDecoder* block allows the acars frame synchronisation and  decoding whereas the *ACARSParser* block interprets each frame asynchronously.
+The *Low Pass Filter* block with a cut-off frequency of 5 KHz allows to retrieve only the band of interest. A resampling of the signal at the frequency of 48 KHz is computed by the *Polyphase Arbitrary Resampler* block, then an amplitude demodulation is done by the *ComplexToMag* and *DC Blocker* blocks. The *ACARSDecoder* block allows the acars frame synchronisation and  decoding whereas the *ACARSParser* block interprets each frame asynchronously.
 The other blocks are here to display the information of interest for the user in the GUI. For instance, the *PyQT Text Outputs*  display two consoles with the raw format and the interpreted format of the decoded frames. The *QT GUI  Time Sink* shows in real time the received signal after the amplitude demodulation.
 
 The PyQT blocks are available through git : https://github.com/osh/gr-pyqt.git. After downloading the source, you must follow the commands below.
