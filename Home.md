@@ -60,12 +60,6 @@ $ make
 $ sudo make install
 </pre>
 
-## Git repository
-
-<pre>
-git clone https://sourceforge.isae.fr/git/supacars
-</pre>
-
 ## Licence
 
 SUPACARS is governed by the CeCILL license (GPL compatible) abiding by the rules of distribution of free software.
